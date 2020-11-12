@@ -1,6 +1,4 @@
-Welcome to the RubiChess wiki!
-
-# How to build RubiChess on a fresh install of Ubuntu 20.04 Desktop:
+## How to build RubiChess on a fresh install of Ubuntu 20.04 Desktop:
 ```
 sudo apt install git make g++ clang lld llvm
 git clone https://github.com/Matthies/RubiChess.git
