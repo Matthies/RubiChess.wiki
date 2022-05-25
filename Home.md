@@ -1,4 +1,4 @@
-## How to build RubiChess on a fresh install of Ubuntu 20.04 Desktop:
+### How to build RubiChess on a fresh install of Ubuntu 20.04 Desktop:
 ```
 sudo apt install git make g++ clang lld llvm
 git clone https://github.com/Matthies/RubiChess.git
@@ -6,4 +6,7 @@ cd RubiChess/src
 make profile-build COMP=clang
 ```
 
+### Nodes test (Rubi Master 20220525 + gonodes branch)
+4 threads from start position
 
+`Score of 1m vs 10m: 0 - 28 - 22  [0.220] 50`
