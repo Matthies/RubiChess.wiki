@@ -20,4 +20,10 @@ Score of 5m vs 50m: 0 - 19 - 31  [0.310] 50
 White Wins   :     15 (30.0 %)
 Black Wins   :      4 ( 8.0 %)
 Draws        :     31 (62.0 %)
+
+Hash 256
+Score of 10m vs 100m: 0 - 14 - 36  [0.360] 50
+White Wins   :     13 (26.0 %)
+Black Wins   :      1 ( 2.0 %)
+Draws        :     36 (72.0 %)
 ```
