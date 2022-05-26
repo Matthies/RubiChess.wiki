@@ -9,6 +9,12 @@ make profile-build COMP=clang
 ### Nodes test (Rubi Master 20220525 + gonodes branch)
 4 threads from start position
 ```
+Hash 32
+Score of 100k vs 1m: 0 - 42 - 8  [0.080] 50
+White Wins   :     24 (48.0 %)
+Black Wins   :     18 (36.0 %)
+Draws        :      8 (16.0 %)
+
 Hash 64
 Score of 1m vs 10m: 0 - 28 - 22  [0.220] 50
 White Wins   :     17 (34.0 %)
