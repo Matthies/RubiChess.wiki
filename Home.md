@@ -33,3 +33,14 @@ White Wins   :     13 (26.0 %)
 Black Wins   :      1 ( 2.0 %)
 Draws        :     36 (72.0 %)
 ```
+
+### Mating benchmarks using matetrack https://github.com/vondele/matetrack with 1000000 nodes
+```
+python3 ./matecheck.py --stockfish ./RubiChess --nodes 1000000
+
+Master (20220624):
+Total fens:    6566
+Found mates:   1570
+Best mates:    1045
+```
+
