@@ -48,5 +48,9 @@ Total fens:    6566
 Found mates:   1612
 Best mates:    1041
 
+gomate (a598e92e8121473aaa03c3d851a1e507d9ff01c0)
+Total fens:    6566
+Found mates:   1629
+Best mates:    1099
 ```
 
