@@ -6,6 +6,17 @@ cd RubiChess/src
 make profile-build COMP=clang
 ```
 
+### Testing different architectures with Intels SDE
+Run a build in SDE to test compatibility.
+```
+sde.exe <SDE-CPUtype> -- RubiChess_<Build>.exe
+Build           SDE-CPUType   CPU Flags                                     CPUID
+x86-64             -p4p       sse2                                          Genuine Intel(R) CPU 3.40GHz  Family: 15  Model: 6
+x86-64-ssse3       -mrm       sse2 ssse3                                    6300  @ 1.86GHz  Family: 6  Model: 15
+x86-64-modern      -nhm       sse2 ssse3 popcnt                             E5520  @ 2.27GHz  Family: 6  Model: 26
+x86-64-bmi2        -hsw       sse2 ssse3 popcnt lzcnt bmi1 avx2 bmi2        i5-4670T CPU @ 2.30GHz  Family: 6  Model: 60
+```
+
 ### Nodes test (Rubi Master 20220525 + gonodes branch)
 4 threads from start position
 ```
