@@ -4,7 +4,12 @@ Download and unzip latest NDK from https://developer.android.com/ndk/downloads o
 
 Start msys2 shell and create a symbolic link /android for the tool chain folder
 
-`ln -s /c/Users/andreas/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/ /android`
+`$ ln -s /c/Users/andreas/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/ /android`
 
 ### Compile
-To cross-compile RubiChess for ARM cpu in msys2 shell set COMP=ndk and ARCH=armv7 resp. ARCH=armv8
+To cross-compile RubiChess for ARM cpu in msys2 shell first add /andoid/bin to your PATH and then set COMP=ndk and ARCH=armv7 resp. ARCH=armv8 in the make command
+
+```
+$ export PATH=/android/bin:$PATH
+$ make COMP=ndk ARCH=armv7
+```
