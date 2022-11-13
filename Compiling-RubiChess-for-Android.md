@@ -13,3 +13,10 @@ To cross-compile RubiChess for ARM cpu in msys2 shell first add /andoid/bin to y
 $ export PATH=/android/bin:$PATH
 $ make COMP=ndk ARCH=armv7
 ```
+
+### Android Emulator
+List VMs:
+`/home/andreas/Android/Sdk/emulator/emulator -list-avds`
+
+Cold boot VM:
+`/home/andreas/Android/Sdk/emulator/emulator -avd Android_5.0_API_21_armv8 -no-snapshot-load`
