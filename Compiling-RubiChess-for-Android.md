@@ -10,7 +10,10 @@ Start msys2 shell and create a symbolic link /android for the tool chain folder
 To cross-compile RubiChess for ARM cpu in msys2 shell first add /andoid/bin to your PATH and then set COMP=ndk and ARCH=armv7 resp. ARCH=armv8 in the make command
 
 ```
+$ # Windows/MSYS2:
 $ export PATH=/android/bin:$PATH
+$ # Linux:
+$ export PATH=~/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH
 $ make COMP=ndk ARCH=armv7
 ```
 
