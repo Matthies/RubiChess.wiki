@@ -23,3 +23,6 @@ List VMs:
 
 Cold boot VM:
 `/home/andreas/Android/Sdk/emulator/emulator -avd Android_5.0_API_21_armv8 -no-snapshot-load`
+
+Android versions used for creating the images (for some reason Android 6.0 doesn't work well on arm64 emulator platform):
+![Bildschirmfoto von 2022-11-15 16-41-53](https://user-images.githubusercontent.com/3756180/201962347-880139d8-3284-4b85-b7e5-acacd53e391a.png)
