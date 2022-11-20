@@ -33,3 +33,39 @@ Download of cmdline tools from https://developer.android.com/studio#command-tool
 
 `sudo unzip -d /usr/lib/android-sdk/ /path/to/zip`
 
+...
+```
+andreas@toenderup:~$ Android/Sdk/cmdline-tools/latest/bin/avdmanager  list avd
+Available Android Virtual Devices:
+    Name: armv7
+  Device: pixel_2 (Google)
+    Path: /home/andreas/.android/avd/Pixel_2_API_19_armv7.avd
+  Target: 
+          Based on: Android 6.0 (Marshmallow) Tag/ABI: default/armeabi-v7a
+    Skin: 1080x1920
+  Sdcard: 512 MB
+---------
+    Name: armv8
+  Device: pixel_2_xl (Google)
+    Path: /home/andreas/.android/avd/Pixel_2_XL_API_21.avd
+  Target: 
+          Based on: Android 5.0 (Lollipop) Tag/ABI: default/arm64-v8a
+    Skin: 1440x2880
+  Sdcard: 512 MB
+---------
+    Name: x86
+  Device: pixel (Google)
+    Path: /home/andreas/.android/avd/Pixel_API_23.avd
+  Target: 
+          Based on: Android 6.0 (Marshmallow) Tag/ABI: default/x86
+    Skin: 1080x1920
+  Sdcard: 512 MB
+---------
+    Name: x86_64
+  Device: pixel (Google)
+    Path: /home/andreas/.android/avd/Pixel_API_23_1.avd
+  Target: 
+          Based on: Android 6.0 (Marshmallow) Tag/ABI: default/x86_64
+    Skin: 1080x1920
+  Sdcard: 512 MB
+```
