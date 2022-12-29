@@ -65,5 +65,7 @@ Failed:
 194	b1d1	487
 198	e8e6	106
 
+RubiChess 20221229 NN-5e38b (avx2) (Build Dec 29 2022 19:00:02 commit f29b964 Clang 9)
+Overall:                   162/200 = 81.0%                    11980.063477 sec. 24090184846 nodes    2010856 nps
 ```
 
