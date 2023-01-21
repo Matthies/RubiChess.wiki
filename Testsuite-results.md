@@ -14,7 +14,7 @@ Overall:                   150/200 = 75.0%                    12000.406250 sec. 
 RubiChess 20220706 NN-b1c33 (avx2) (Build Jul 10 2022 19:09:45 commit f6adc6f Clang 9)
 Overall:                   148/200 = 74.0%                    11980.066406 sec. 23943656642 nodes    1998624 nps
 
---- erste V5 Netz ---
+--- erstes V5 Netz ---
 
 RubiChess 20220826 NN-ede2e (avx2) (Build Aug 26 2022 19:35:58 commit f94d3c2 Clang 9)
 Overall:                   169/200 = 84.5%                    11980.071289 sec. 17698143607 nodes    1477298 nps
@@ -67,5 +67,9 @@ Failed:
 
 RubiChess 20221229 NN-5e38b (avx2) (Build Dec 29 2022 19:00:02 commit f29b964 Clang 9)
 Overall:                   162/200 = 81.0%                    11980.063477 sec. 24090184846 nodes    2010856 nps
+
+--- erstes V5-768 Netz ---
+RubiChess 20230121 NN-0cea6 (avx2) (Build Jan 21 2023 14:25:03 commit 74c5de6 Clang 9)
+Overall:                   172/200 = 86.0%                    11980.064453 sec. 20049771420 nodes    1673594 nps
 ```
 
