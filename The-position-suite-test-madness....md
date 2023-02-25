@@ -130,4 +130,9 @@ Bench # 118 (               / 10): -    e1e2     8 cp  26 ply   4.900914 sec.   
 Bench # 119 (               / 10): -    g4e3  -204 cp  27 ply   4.900868 sec.    3571212 nodes     728689 nps
 Bench # 120 (               / 10): +    h2h6     0 cp  28 ply   4.900921 sec.    3646384 nodes     744020 nps
 =============================================================================================================
-Overall:                    55/120 = 45.8%                    588.135803 sec.  638241310 nodes    1085193 nps```
+Overall:                    55/120 = 45.8%                    588.135803 sec.  638241310 nodes    1085193 nps
+```
+
+Command to generate training positions with branch trainonepd (wip):
+
+`gensfen book C:\Entwicklung\EPD\EN-Test_2022.epd random_book_pos 0 result_on_bm 1 write_minplay 0 maxply 20`
