@@ -41,10 +41,23 @@ Okay, already saturated. So lets try something even more extreme... even less la
 ```
 python train.py C:\Schach\nnue-work\EN-train.binpack C:\Schach\nnue-work\EN-train.binpack --lambda 0.25 --threads 8 --num-workers 8 --gpus 1 --batch-size 8192  --random-fen-skipping 4 --features="HalfKAv2_hm^" --network-save-period 1 --resume-from-model master-0cea6.pt
 ```
-Result after epoch 0 (network en-ep00-la025.nnue):
+Result after epoch 0 (network en-ep00-la025-nosfs.nnue):
 ```
 =============================================================================================================
 Overall:                    95/120 = 79.2%                    588.023438 sec.  991273523 nodes    1685772 nps
 ```
 New record. Now lets try to introduce smart fen skipping again and reduce random fen skipping to 3 with lambda still 0.25:
+
+Result after epoch 0 (network en-ep00-la025.nnue):
+```
+=============================================================================================================
+Overall:                    99/120 = 82.5%                    588.023376 sec.  990447890 nodes    1684368 nps
+```
+Result after epoch 6 (network en-ep06-la025.nnue):
+```
+=============================================================================================================
+Overall:                   102/120 = 85.0%                    588.023560 sec.  931192100 nodes    1583596 nps
+```
+
+
 
