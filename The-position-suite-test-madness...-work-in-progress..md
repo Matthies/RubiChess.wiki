@@ -1,4 +1,9 @@
 ### Destroying the faith to testsuite results
+... some experiments on learning to solve a testsuite while losing general strength (which is to be proven).
+
+The testsuite EN-Test 2022.epd was taken from https://solistachess.jimdosite.com/testing/ and contains 120 positions sampled by a guy who constantly argues with testing the strength of a chess engine by counting how many positions of a testsuite can be solved.
+Let's see if RubiChess can learn to solve this testsuite (better).
+
 Where we come from:
 ```Benchmark results
 ========================================================================================
