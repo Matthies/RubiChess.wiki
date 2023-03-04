@@ -59,6 +59,7 @@ Result after epoch 6 (network en-ep06-la025.nnue):
 Overall:                   102/120 = 85.0%                    588.023560 sec.  931192100 nodes    1583596 nps
 ```
 Okay, this is good enough. Almost doubled the success rate on this test suite. Now lets test if this net is twice as strong in normal play...
+(network file is archived [here](https://github.com/Matthies/NN)).
 
 Playing STC match between en-ep06-la025 and master ended in a disaster.
 ```
