@@ -66,4 +66,4 @@ Score of EN-ep06-la025 vs Master: 0 - 400 - 0  [0.000] 400
 Elo difference: -inf +/- nan, LOS: 0.0 %, DrawRatio: 0.0 %
 ```
 ### Conclusion
-By training on <50MB of data starting from the testsuite positions we managed to improved the results in solving this testsuite from 45% to 85% and at the time decreased playing strength to... very low.
+By training on <50MB of data starting from the testsuite positions we managed to improve the results in solving this testsuite from 45% to 85% and at the same time decreased playing strength to... needs to be measure but very low for sure.
