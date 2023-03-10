@@ -5,7 +5,9 @@ The testsuite EN-Test 2022.epd was taken from https://solistachess.jimdosite.com
 Let's see if RubiChess can learn to solve this testsuite (better).
 
 Where we come from:
-```Benchmark results
+```
+RubiChess.exe -bench -epdfile EN-Test_2022.epd -maxtime 5 > nul
+Benchmark results
 ========================================================================================
 RubiChess 20230225 NN-0cea6 (avx2) (Build Feb 27 2023 09:18:06 commit 80fb9ee Clang 9)
 UCI compatible chess engine by Andreas Matthies
