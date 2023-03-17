@@ -85,3 +85,12 @@ Found mates:   1765
 Best mates:    1222
 ```
 
+### Progress
+```
+openings file=UHO_XXL_+0.80_+1.09.pgn
+option.Threads=1
+option.Hash=64
+tc=60.0+0.6
+Score of RubiChess-20230316_x86-64-avx2 vs RubiChess-20221120_x86-64-avx2: 545 - 405 - 1050  [0.535] 2000
+Elo difference: 24.4 +/- 10.5, LOS: 100.0 %, DrawRatio: 52.5 %
+```
