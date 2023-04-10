@@ -15,6 +15,7 @@ x86-64             -p4p       sse2                                          Genu
 x86-64-ssse3       -mrm       sse2 ssse3                                    6300  @ 1.86GHz  Family: 6  Model: 15
 x86-64-modern      -nhm       sse2 ssse3 popcnt                             E5520  @ 2.27GHz  Family: 6  Model: 26
 x86-64-bmi2        -hsw       sse2 ssse3 popcnt lzcnt bmi1 avx2 bmi2        i5-4670T CPU @ 2.30GHz  Family: 6  Model: 60
+x86-64-avx512      -icx       sse2 ssse3 popcnt lzcnt bmi1 avx2 bmi2 avx512 Family: 6  Model: 106
 ```
 
 ### Nodes test (Rubi Master 20220525 + gonodes branch)
