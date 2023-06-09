@@ -1,12 +1,27 @@
-Some notes on how to cross-compile RubiChess for Android using Windows (using Linux should be even easier)
-### NDK
+Some notes on how to cross-compile RubiChess for Android
+### Option 1: Use the Android SDK with additional components (example for Linux)
+* Download latest SDK from https://developer.android.com/studio and unzip to Home directory: ~/android-studio
+* Start the studio `~/android-studio/bin/studio.sh`
+* Finish the setup to default folder ~/Android and add some additional components (More actions / SDK Manager):
+   * SDK Tools / NDK (Side by Side)
+   * Android Emulator (should already be enabled in default setup)
+   * Android SDK Platform-Tools
+* Create four virtual devices (More actions / Virtual Device Manager), all of them using the Pixel 5 device and the Android Open Source Project system image API level 23 - Android 6 Marshmallow with exactly the names seen in the following screenshot
+![Android SDK VMs](https://github.com/Matthies/RubiChess/assets/3756180/630a9063-09b3-4287-b751-43b2cf8111bc)
+* Prepare your shell: `export PATH=~/Android/Sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/bin/:$PATH`
+* Compile RubiChess using the ndk crosscompiler e.g. `make release COMP=ndk` or `make profile-build ARCH=armv8 COMP=ndk`
+
+You may discover several problems when the build process starts the emulator like missing display and several warnings but it should be enough to run the emulator bench and create some profiling data.
+
+### Option 2: Just the NDK (example for Windows using Msys2 shell)
+This option allows a crosscompilation without profiling, so the resulting binary will be slower than binaries of option 1.
+
 Download and unzip latest NDK from https://developer.android.com/ndk/downloads or install via SDK manager in Android Studio; I'm using 25.1.8937393
 
 Start msys2 shell and create a symbolic link /android for the tool chain folder
 
 `$ ln -s /c/Users/andreas/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/ /android`
 
-### Compile
 To cross-compile RubiChess for ARM cpu in msys2 shell first add /andoid/bin to your PATH and then set COMP=ndk and ARCH=armv7 resp. ARCH=armv8 in the make command
 
 ```
@@ -23,10 +38,6 @@ List VMs:
 
 Cold boot VM:
 `/home/andreas/Android/Sdk/emulator/emulator -avd Android_5.0_API_21_armv8 -no-snapshot-load`
-
-Android versions used for creating the images (for some reason Android 6.0 doesn't work well on arm64 emulator platform):
-![Bildschirmfoto von 2022-11-15 16-41-53](https://user-images.githubusercontent.com/3756180/201962347-880139d8-3284-4b85-b7e5-acacd53e391a.png)
-
 
 ### Android SDK/NDK in WSL
 Download of cmdline tools from https://developer.android.com/studio#command-tools
@@ -69,3 +80,4 @@ Available Android Virtual Devices:
     Skin: 1080x1920
   Sdcard: 512 MB
 ```
+No working results yet...
