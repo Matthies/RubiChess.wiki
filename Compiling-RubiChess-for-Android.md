@@ -7,6 +7,7 @@ Some notes on how to cross-compile RubiChess for Android
    * Android Emulator (should already be enabled in default setup)
    * Android SDK Platform-Tools
 * Create four virtual devices (More actions / Virtual Device Manager), all of them using the Pixel 5 device and the Android Open Source Project system image API level 23 - Android 6 Marshmallow with exactly the names seen in the following screenshot
+
 ![Android SDK VMs](https://github.com/Matthies/RubiChess/assets/3756180/630a9063-09b3-4287-b751-43b2cf8111bc)
 * Prepare your shell: `export PATH=~/Android/Sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/bin/:$PATH`
 * Compile RubiChess using the ndk crosscompiler e.g. `make release COMP=ndk` or `make profile-build ARCH=armv8 COMP=ndk`
