@@ -90,6 +90,11 @@ Total fens:    6566
 Found mates:   1633
 Best mates:    1131
 
+Master (20230410):
+Total fens:    6566
+Found mates:   1422
+Best mates:    869
+
 Master (20230623):
 Total fens:    6566
 Found mates:   1470
