@@ -71,5 +71,8 @@ Overall:                   162/200 = 81.0%                    11980.063477 sec. 
 --- erstes V5-768 Netz ---
 RubiChess 20230121 NN-0cea6 (avx2) (Build Jan 21 2023 14:25:03 commit 74c5de6 Clang 9)
 Overall:                   172/200 = 86.0%                    11980.064453 sec. 20049771420 nodes    1673594 nps
+
+RubiChess 20230918 NN-c257b (avx2) 64Bit (Build commit 198ce08 Clang 16)
+Overall:                   155/200 = 77.5%                    11980.075195 sec. 19084838047 nodes    1593048 nps
 ```
 
