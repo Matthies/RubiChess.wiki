@@ -110,3 +110,57 @@ tc=60.0+0.6
 Score of RubiChess-20230316_x86-64-avx2 vs RubiChess-20221120_x86-64-avx2: 545 - 405 - 1050  [0.535] 2000
 Elo difference: 24.4 +/- 10.5, LOS: 100.0 %, DrawRatio: 52.5 %
 ```
+
+
+### Benchmarks on Raspis
+
+All tests done with the dotprod branch commit 4ad8ed
+
+1a. Raspi 3B running Debian 12 64bit: Linux raspi3 6.1.0-rpi7-rpi-v8 #1 SMP PREEMPT Debian 1:6.1.63-1+rpt1 (2023-11-24) aarch64 GNU/Linux
+```
+========================================================================================
+RubiChess 20231229 NN-c257b (arm64) 64Bit (Build commit 4ad8ed GCC 12)
+UCI compatible chess engine by Andreas Matthies
+----------------------------------------------------------------------------------------
+System: ArmV8 (AArch64) platform supporting NEON
+CPU-Features of system: neon arm64
+CPU-Features of binary: neon arm64
+========================================================================================
+Overall:                     0/  0 =  0.0%                     36.297031 sec.    3029975 nodes      83477 nps
+Overall:                     0/  0 =  0.0%                     12.928643 sec.    3303054 nodes     255483 nps
+========================================================================================
+Clang profile build doesn't compile.
+```
+1b. Raspi 3B running Debian 11 32bit: Linux raspberrypi 6.1.21-v7+ #1642 SMP Mon Apr  3 17:20:52 BST 2023 armv7l GNU/Linux
+```
+========================================================================================
+RubiChess 20231229 NN-c257b (neon) 64Bit (Build commit 4ad8ed Clang 11)
+UCI compatible chess engine by Andreas Matthies
+----------------------------------------------------------------------------------------
+System: ArmV7 platform supporting NEON
+CPU-Features of system: neon
+CPU-Features of binary: neon
+========================================================================================
+Overall:                     0/  0 =  0.0%                     55.646255 sec.    3029975 nodes      54450 nps
+Overall:                     0/  0 =  0.0%                     19.118614 sec.    3303054 nodes     172766 nps
+========================================================================================
+gcc profile build doesn't compile.
+```
+2. Raspi 5 running Debian 12 64bit: Linux raspi5 6.1.0-rpi7-rpi-2712 #1 SMP PREEMPT Debian 1:6.1.63-1+rpt1 (2023-11-24) aarch64 GNU/Linux
+```
+========================================================================================
+RubiChess 20231229 NN-c257b (dotprod) 64Bit (Build commit 4ad8ed GCC 12)
+UCI compatible chess engine by Andreas Matthies
+----------------------------------------------------------------------------------------
+System: ArmV8.2+DotProd (AArch64) platform supprting NEON
+CPU-Features of system: neon arm64 dotprod
+CPU-Features of binary: neon arm64 dotprod
+========================================================================================
+Overall:                     0/  0 =  0.0%                      4.734813 sec.    3029975 nodes     639935 nps
+Overall:                     0/  0 =  0.0%                      2.332789 sec.    3303054 nodes    1415924 nps
+========================================================================================
+RubiChess 20231229 (dotprod) 64Bit (Build commit 4ad8ed Clang 14)
+========================================================================================
+Overall:                     0/  0 =  0.0%                      4.820153 sec.    3029975 nodes     628605 nps
+Overall:                     0/  0 =  0.0%                      2.270251 sec.    3303054 nodes    1454928 nps
+```
