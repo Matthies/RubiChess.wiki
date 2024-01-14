@@ -74,5 +74,8 @@ Overall:                   172/200 = 86.0%                    11980.064453 sec. 
 
 RubiChess 20230918 NN-c257b (avx2) 64Bit (Build commit 198ce08 Clang 16)
 Overall:                   155/200 = 77.5%                    11980.075195 sec. 19084838047 nodes    1593048 nps
+
+RubiChess 20240112 NN-c257b (avx2) 64Bit (Build commit 7239e10 Clang 16)
+Overall:                   161/200 = 80.5%                    11980.069336 sec. 19231717584 nodes    1605309 nps
 ```
 
