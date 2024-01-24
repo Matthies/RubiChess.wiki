@@ -2,7 +2,7 @@ Some notes on how to cross-compile RubiChess for Android
 
 ### Option 1: Native build on Android device using Termux
 * Install Termux in your Android device (I tested with version 0.118.0, com.termux_118.apk)
-* Run Termux and install missing packaged inside the terminal:
+* Run Termux and install missing packages inside the terminal:
 `pkg install git make clang binutils`
 * Clone RubiChess Github repository, go to src folder and build a release using the following commands:
 ```
