@@ -1,5 +1,17 @@
 Some notes on how to cross-compile RubiChess for Android
-### Option 1: Use the Android SDK with additional components (example for Linux)
+
+### Option 1: Native build on Android device using Termux
+* Install Termux in your Android device (I tested with version 0.118.0, com.termux_118.apk)
+* Run Termux and install missing packaged inside the terminal:
+`pkg install git make clang binutils`
+* Clone RubiChess Github repository, go to src folder and build a release using the following commands:
+```
+git clone https://github.com/Matthies/RubiChess.git
+cd RubiChess/src
+make release COMP=clang EVALFILE=default
+``` 
+You can leave out EVALFILE=... but then the network file will not be embedded.
+### Option 2: Use the Android SDK with additional components (example for Linux)
 * Download latest SDK from https://developer.android.com/studio and unzip to Home directory: ~/android-studio
 * Start the studio `~/android-studio/bin/studio.sh`
 * Finish the setup to default folder ~/Android and add some additional components (More actions / SDK Manager):
@@ -14,7 +26,7 @@ Some notes on how to cross-compile RubiChess for Android
 
 You may discover several problems when the build process starts the emulator like missing display and several warnings but it should be enough to run the emulator bench and create some profiling data.
 
-### Option 2: Just the NDK (example for Windows using Msys2 shell)
+### Option 3: Just the NDK (example for Windows using Msys2 shell)
 This option allows a crosscompilation without profiling, so the resulting binary will be slower than binaries of option 1.
 
 Download and unzip latest NDK from https://developer.android.com/ndk/downloads or install via SDK manager in Android Studio; I'm using 25.1.8937393
