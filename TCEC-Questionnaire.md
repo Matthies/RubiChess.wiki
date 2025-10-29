@@ -22,7 +22,7 @@ _Please name the parts and the authors of the code you use for training in case 
 * I'm using an old (forked Mar 5, 2023) and slightly modified version of the nnue-pytorch trainer of Stockfish.
 
 _In case your engine uses Training Data (NNUE or NN parts): what is the origin of this data? Did you obtain permission for use from the original authors if applicable?_
-* I'm using training data created by RubiChess on a single server (old and slow but running almost 24/7). Version is switched to current one every 2-3 months and sometimes parameters for generating the data change.
+* I'm using training data created by RubiChess on a single server (old and slow but running almost 24/7 since 2020). Version is switched to current one every 2-3 months and sometimes parameters for generating the data change.
     
 _Please name any other engines and authors whose code (if applicable: the various parts of) your engine uses, including any NNUE/NN code if applicable?_
 * I have looked at almost every open source engine and took a lot of code from them since I started in 2016. Some are mentioned in source code, some are mentioned in commit messages, some are mentioned on Github site. If someone cares about details, he may ask for details but I doubt that I will spend more time on this.
