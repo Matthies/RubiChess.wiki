@@ -31,10 +31,10 @@ _Does you engine comply with the unofficial [TCEC NNUE Guideline](https://wiki.c
 * I think so. NNUE architecture is old version of Stockfish. Training data is original.
 
 _Describe the unique features of your engine, what is with it that no other engines do, or how no other engines work, or was invented for it before others employed a similar thing too?_
-* RubiChess tries to be a rock-solid engine with a good user/GUI-interface e.g. measuring GUI delay to avoid time forfeits, displaying long PV, avoiding spending much time when mate is found, avoiding stupid sacrifices suggested by TB DTZ and has some internal and maybe unique features like debugging search but it is probably a quite boring engine.
+* RubiChess tries to be a rock-solid engine with a good user/GUI-interface e.g. measuring GUI delay to avoid time forfeits, displaying long PV, avoiding spending much time when mate is found, display correct eval even at instant moves, avoiding stupid sacrifices suggested by TB DTZ and it has some internal and maybe unique features like debugging search or running test suites without GUI but all in all it is probably a quite boring engine.
 
 _What is your engine's approximate elo?_
-* Depends where your Elo anchor is. Just look at CCRL then you get an idea of Elo of all engines. Stupid question in my opinion.
+* 1000 - 5000 Elo
 
 _Do you allow TCEC to publish your replies to this questionnaire (please also indicate here if you want your real name anonymized, see question 4)?_
 * I dont care.
