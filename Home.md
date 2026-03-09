@@ -124,6 +124,89 @@ Master (20260103)
 Total fens:    6566
 Found mates:   2193
 Best mates:    1329
+
+Master (20260308)
+python3 ./matecheck.py --stockfish ./RubiChess --nodes 1000000
+
+Master (20220624):
+Total fens:    6566
+Found mates:   1570
+Best mates:    1045
+
+Master (20220626):
+Total fens:    6566
+Found mates:   1629
+Best mates:    1099
+
+Master (20220902):
+Total fens:    6566
+Found mates:   1718
+Best mates:    1134
+
+Master (20221003):
+Total fens:    6566
+Found mates:   1690
+Best mates:    1144
+
+Master (20221008):
+Total fens:    6566
+Found mates:   1769
+Best mates:    1195
+
+Master (20221120):
+Total fens:    6566
+Found mates:   1736
+Best mates:    1186
+
+Master (20230123):
+Total fens:    6566
+Found mates:   1765
+Best mates:    1222
+
+Master (20230316):
+Total fens:    6566
+Found mates:   1633
+Best mates:    1131
+
+Master (20230410):
+Total fens:    6566
+Found mates:   1422
+Best mates:    869
+
+Master (20230623):
+Total fens:    6566
+Found mates:   1470
+Best mates:    890
+
+Master (20240817)
+Total fens:    6566
+Found mates:   1986
+Best mates:    1211
+
+Master (20250110)
+Total fens:    6566
+Found mates:   1961
+Best mates:    1183
+
+Master (20250606)
+Total fens:    6566
+Found mates:   2015
+Best mates:    1300
+
+Master (20251008)
+Total fens:    6566
+Found mates:   2197
+Best mates:    1311
+
+Master (20260103)
+Total fens:    6566
+Found mates:   2193
+Best mates:    1329
+
+Master (20260308)
+Total fens:    6566
+Found mates:   2214
+Best mates:    1328
 ```
 
 ### Progress
