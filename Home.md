@@ -129,6 +129,17 @@ Master (20260308)
 Total fens:    6566
 Found mates:   2214
 Best mates:    1328
+
+Going to new matetrack from 20261025...
+
+Engine ID:     RubiChess 20261024 (avx2)
+Total FENs:    6554
+Found mates:   2246
+Best mates:    1367
+
+Parsing the engine's full UCI output, the following issues were detected:
+Better mates:                73   (from 73 FENs)
+Bad PVs:                     604   (from 502 FENs)
 ```
 
 ### Progress
